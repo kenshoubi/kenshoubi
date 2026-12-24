@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16" role="img" aria-label="divider">
+<defs>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="16"><rect width="1000" height="16" fill="url(#fade)"/></mask>
+  <filter id="g" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="16"><feGaussianBlur stdDeviation="2.5"/></filter>
+  <linearGradient id="rb" gradientUnits="userSpaceOnUse" x1="40" x2="960"><stop offset="0" stop-color="#67d4f5"/><stop offset=".5" stop-color="#8b9cff"/><stop offset="1" stop-color="#4f9dff"/></linearGradient>
+</defs>
+<style>
+  .grow{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) .2s both;transform-origin:500px 8px}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion: reduce){.grow{animation:none}}
+</style>
+<g mask="url(#m)"><g class="grow">
+  <line x1="40" y1="8" x2="960" y2="8" stroke="url(#rb)" stroke-width="5" opacity=".45" filter="url(#g)"/>
+  <line x1="40" y1="8" x2="960" y2="8" stroke="url(#rb)" stroke-width="1.4"/>
+</g></g>
+</svg>

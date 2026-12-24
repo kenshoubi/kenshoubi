@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Most used languages">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f7fa"/></linearGradient>
+  <clipPath id="cp"><rect width="1000" height="200" rx="14"/></clipPath>
+  <clipPath id="bar"><rect x="44" y="44" width="912" height="8" rx="4"/></clipPath>
+</defs>
+<style>
+  .grow{animation:grow 1.2s cubic-bezier(.2,.8,.2,1) .3s both;transform-origin:44px 48px}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .nm{font:500 16px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#1f2328} .pc{font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+  .nmn{font:500 30px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#1f2328} .pcn{font:500 27px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+  .ft{font:500 11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8c959f;letter-spacing:2px}
+  .n{display:none}
+  @media (max-width: 600px){.w{display:none} .n{display:inline}}
+  @media (prefers-reduced-motion: reduce){.grow{animation:none}}
+</style>
+<g clip-path="url(#cp)">
+<rect width="1000" height="200" fill="url(#bg)"/>
+<rect x="44" y="44" width="912" height="8" rx="4" fill="#e6eaef"/>
+<g clip-path="url(#bar)"><g class="grow"><rect x="44.0" y="44" width="817.1" height="8" fill="#0e7fa8"/><rect x="861.1" y="44" width="54.6" height="8" fill="#c27c0e"/><rect x="915.7" y="44" width="29.7" height="8" fill="#4f5bd5"/><rect x="945.4" y="44" width="4.2" height="8" fill="#1d6fe0"/><rect x="949.5" y="44" width="3.3" height="8" fill="#1e3a8a"/><rect x="952.8" y="44" width="3.0" height="8" fill="#94a3b8"/><rect x="954.9" y="44" width="3.0" height="8" fill="#475569"/></g></g>
+<g class="w"><rect x="44" y="93" width="10" height="10" rx="2" fill="#0e7fa8"/><text x="64" y="104" class="nm">C++</text><text x="304" y="104" text-anchor="end" class="pc">89.6%</text><rect x="348" y="93" width="10" height="10" rx="2" fill="#c27c0e"/><text x="368" y="104" class="nm">Python</text><text x="608" y="104" text-anchor="end" class="pc">6.0%</text><rect x="652" y="93" width="10" height="10" rx="2" fill="#4f5bd5"/><text x="672" y="104" class="nm">CMake</text><text x="912" y="104" text-anchor="end" class="pc">3.3%</text><rect x="44" y="131" width="10" height="10" rx="2" fill="#1d6fe0"/><text x="64" y="142" class="nm">Cuda</text><text x="304" y="142" text-anchor="end" class="pc">0.5%</text><rect x="348" y="131" width="10" height="10" rx="2" fill="#1e3a8a"/><text x="368" y="142" class="nm">Shell</text><text x="608" y="142" text-anchor="end" class="pc">0.4%</text><rect x="652" y="131" width="10" height="10" rx="2" fill="#94a3b8"/><text x="672" y="142" class="nm">JavaScript</text><text x="912" y="142" text-anchor="end" class="pc">0.2%</text><rect x="44" y="169" width="10" height="10" rx="2" fill="#475569"/><text x="64" y="180" class="nm">Other</text><text x="304" y="180" text-anchor="end" class="pc">0.1%</text>
+<text x="956" y="182" text-anchor="end" class="ft">PUBLIC REPOSITORIES · BY BYTES</text></g>
+<g class="n"><rect x="44" y="99" width="10" height="10" rx="2" fill="#0e7fa8"/><text x="64" y="110" class="nmn">C++</text><text x="456" y="110" text-anchor="end" class="pcn">89.6%</text><rect x="500" y="99" width="10" height="10" rx="2" fill="#c27c0e"/><text x="520" y="110" class="nmn">Python</text><text x="912" y="110" text-anchor="end" class="pcn">6.0%</text><rect x="44" y="143" width="10" height="10" rx="2" fill="#4f5bd5"/><text x="64" y="154" class="nmn">CMake</text><text x="456" y="154" text-anchor="end" class="pcn">3.3%</text><rect x="500" y="143" width="10" height="10" rx="2" fill="#1d6fe0"/><text x="520" y="154" class="nmn">Cuda</text><text x="912" y="154" text-anchor="end" class="pcn">0.5%</text></g>
+</g>
+<rect x=".5" y=".5" width="999" height="199" rx="14" fill="none" stroke="#d0d7de"/>
+</svg>

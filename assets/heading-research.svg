@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="40" viewBox="0 0 210 40" role="img" aria-label="RESEARCH">
+<defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#67d4f5"/><stop offset="1" stop-color="#8b9cff"/></linearGradient></defs>
+<rect x="2" y="19" width="24" height="2" rx="1" fill="url(#hl)"/>
+<text x="38" y="26.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="4.5" fill="#e6edf3">RESEARCH</text>
+</svg>

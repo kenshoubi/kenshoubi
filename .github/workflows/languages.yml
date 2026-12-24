@@ -1,0 +1,33 @@
+name: Update languages card
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # every Monday 12:17 JST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/languages_card.py", ".github/workflows/languages.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build assets/languages.svg and assets/languages-light.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/languages_card.py --user "${{ github.repository_owner }}" --out-dir assets
+      - name: Commit if changed
+        run: |
+          git add assets/languages.svg assets/languages-light.svg
+          if git diff --cached --quiet; then
+            echo "languages cards unchanged"
+            exit 0
+          fi
+          git config user.name "kenshoubi"
+          git config user.email "92079949+kenshoubi@users.noreply.github.com"
+          git commit -m "Update languages card"
+          git push
